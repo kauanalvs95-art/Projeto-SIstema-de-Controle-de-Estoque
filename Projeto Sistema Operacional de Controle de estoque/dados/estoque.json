@@ -1,0 +1,14 @@
+[
+    {
+        "nome": "Bolacha",
+        "preco": 3.0,
+        "quantidade": 60,
+        "codigo": "0001"
+    },
+    {
+        "nome": "Leite",
+        "preco": 5.0,
+        "quantidade": 70,
+        "codigo": "0002"
+    }
+]
